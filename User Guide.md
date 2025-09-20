@@ -18,7 +18,7 @@ The stable branch currently installs:
 
 2) Run the installer (stable branch):
 ```bash
-curl -L https://github.com/Shahzebqazi/Asus-Z13-Flow-2025-PCMR/raw/stable/pcmr.sh | bash
+curl -L https://github.com/Shahzebqazi/Asus-Z13-Flow-2025-PCMR/raw/stable/Install_Arch.sh | bash
 ```
 
 - If you have a USB-C Ethernet dongle, keep it handy (in case Wi‑Fi is finicky on the installer).
@@ -33,7 +33,7 @@ curl -L https://github.com/Shahzebqazi/Asus-Z13-Flow-2025-PCMR/raw/stable/pcmr.s
 If you prefer an explicit config instead of defaults:
 
 ```bash
-./pcmr.sh --config Configs/Zen.json
+./Install_Arch.sh --config Configs/Zen.json
 ```
 
 ## Dual‑Boot Prep on Windows (Enhanced)
