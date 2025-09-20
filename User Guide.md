@@ -18,7 +18,18 @@ The stable branch currently installs:
 
 2) Run the installer (stable branch):
 ```bash
-curl -L https://github.com/Shahzebqazi/Asus-Z13-Flow-2025-PCMR/raw/stable/Install_Arch.sh | bash
+# Download and extract the stable branch tarball
+curl -L https://github.com/Shahzebqazi/Asus-Z13-Flow-2025-PCMR/archive/refs/heads/stable.tar.gz | tar xz
+
+# Enter the extracted directory
+cd Asus-Z13-Flow-2025-PCMR-stable
+
+# Run the installer
+bash Install_Arch.sh
+
+# Note:
+# You may need to pass a specific config file, e.g.:
+bash Install_Arch.sh --config Config/config.filename
 ```
 
 - If you have a USB-C Ethernet dongle, keep it handy (in case Wi‑Fi is finicky on the installer).
